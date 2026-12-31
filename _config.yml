@@ -22,7 +22,7 @@ repository: "wxchen2001-commits/wxchen2001-commits.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Profile.jpg"
+  avatar           : "arthur-avatar.jpg"
   name             : "Arthur W. Chen"
   pronouns         :
   bio              : "MBanFin candidate applying machine learning and textual analysis to commodity futures and climate risk. FRM."
@@ -142,7 +142,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "Profile.jpg" # Social media default site image
+og_image                 : "og-cover.jpg" # Social media default site image
 og_description           : "Empirical asset pricing, commodity futures, and climate/policy risk" # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -178,6 +178,18 @@ exclude:
   - CHANGELOG
   - Capfile
   - config
+  - markdown_generator   # template leftovers, not part of the site
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - files/bibtex1.bib
   - Dockerfile
   - Gemfile
   - Gruntfile.js

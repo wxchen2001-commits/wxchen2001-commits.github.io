@@ -2,6 +2,7 @@
 title: "When Does Precision Pay? Asymmetric Loss and the Economic Value of Machine-Learning-based Volatility Forecasts"
 collection: publications
 category: workingpapers
+published: false   # hidden; delete this line to show it again
 permalink: /publication/2026-09-01-when-does-precision-pay
 excerpt: 'Under review at the International Review of Economics & Finance. Evaluates when machine-learning volatility forecasts create economic value under asymmetric loss.'
 date: 2026-09-01

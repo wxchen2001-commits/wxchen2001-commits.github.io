@@ -2,6 +2,7 @@
 title: "Signals in the Noise: A Machine-Learning Approach to Pricing Alternative Information Shocks in Chinese Agricultural Futures"
 collection: publications
 category: workingpapers
+published: false   # hidden; delete this line to show it again
 permalink: /publication/2026-07-01-signals-in-the-noise
 excerpt: 'Under review at the Journal of Futures Markets. Asks when alternative and unstructured information carries priced signal rather than noise in Chinese agricultural futures.'
 date: 2026-07-01

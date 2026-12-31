@@ -2,6 +2,7 @@
 title: "Securitizing the Green Transition: Battery Supply Chains, Economic Security, and the Costs of Deglobalization"
 collection: publications
 category: workingpapers
+published: false   # hidden; delete this line to show it again
 permalink: /publication/2026-06-01-securitizing-the-green-transition
 excerpt: 'Under review at Alternatives: Global, Local, Political. Examines how battery supply chains became an object of economic security policy, and what deglobalization costs the green transition.'
 date: 2026-06-01

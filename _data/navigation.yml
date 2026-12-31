@@ -12,7 +12,7 @@ main:
     url: /
 
   - title: "Publications"
-    url: /publications/
+    url: /#publications
 
 
 # Removed from the navigation: Talks, Teaching, Portfolio, Blog Posts, Guide.

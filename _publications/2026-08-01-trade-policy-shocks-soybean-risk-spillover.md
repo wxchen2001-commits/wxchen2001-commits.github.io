@@ -2,6 +2,7 @@
 title: "Trade Policy Shocks, Exchange Rate Fluctuations, and Agricultural Financial Risk Spillover: Evidence from Soybean Markets in China and the United States"
 collection: publications
 category: workingpapers
+published: false   # hidden; delete this line to show it again
 permalink: /publication/2026-08-01-trade-policy-shocks-soybean-risk-spillover
 excerpt: 'Revised and resubmitted at SN Business &amp; Economics. Separates the trade-policy and exchange-rate channels through which risk spills over between Chinese and U.S. soybean markets.'
 date: 2026-08-01

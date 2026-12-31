@@ -2,6 +2,7 @@
 title: "Local Attention Matters: Evidence from Regional Climate Stress and Spillovers to Global Natural Gas Volatility"
 collection: publications
 category: workingpapers
+published: false   # hidden; delete this line to show it again
 permalink: /publication/2026-05-01-missing-climate-channel-gas-market-risk
 excerpt: 'Under review at Energy Economics. Traces how regional climate stress and local attention spill over to global natural gas volatility.'
 date: 2026-05-01
