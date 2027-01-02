@@ -406,7 +406,7 @@ footer a{color:var(--ink)}footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="eyebrow rv">Collaboration network</div>
     <h2 class="headline rv">Seven regions.<br><span class="grad">One research agenda.</span></h2>
-    <p class="subhead rv d1" style="margin-top:14px">Co-authors and research partners connected from my base in Melbourne.</p>
+    <p class="subhead rv d1" style="margin-top:14px">Co-authors and research partners connected from my base in Edinburgh.</p>
     <div class="mapwrap rv zoom" id="mapcard"><svg id="map" viewBox="0 0 960 470" role="img" aria-label="World map of research collaborators in China, Hong Kong, Australia, New Zealand, the United States, the United Kingdom and Poland"></svg></div>
     <div class="regions rv"><span>Mainland China</span><span>Hong Kong</span><span>Australia</span><span>New Zealand</span><span>United States</span><span>United Kingdom</span><span>Poland</span></div>
   </div>
@@ -447,7 +447,7 @@ footer a{color:var(--ink)}footer a:hover{text-decoration:underline}
 
     <h3 class="sub2 rv">Projects.</h3>
     <div class="rows rv">
-      <div class="row"><b>Campus Electrification Decision-Support</b><span>Monash Net Zero Initiative</span><em>2026 – Present</em></div>
+      <div class="row"><b>Campus Electrification Decision-Support</b><span>Monash Net Zero Initiative</span><em>2026</em></div>
       <div class="row"><b>The Impact of “Common Prosperity” on China’s Economy</b><span>With Prof. Y. Xing, Liaoning University</span><em>2022 – 2023</em></div>
       <div class="row"><b>Collaborative Training Model</b><span>Liaoning Province education research project</span><em>2022</em></div>
       <div class="row"><b>AI Cloud Trending-Content Business</b><span>Cloud-hosted AI tools that track trending topics</span><em>Business project</em></div>
@@ -476,7 +476,7 @@ footer a{color:var(--ink)}footer a:hover{text-decoration:underline}
 
 <footer>
   <div class="wrap">
-    <span>Copyright © <span id="yr"></span> Arthur Walter (Wenxuan) Chen. Melbourne, Australia.</span>
+    <span>Copyright © <span id="yr"></span> Arthur Walter (Wenxuan) Chen. Edinburgh, United Kingdom.</span>
     <span><a href="#publications">Publications</a> · <a href="mailto:wc4021@hw.ac.uk" data-copy-email>wc4021@hw.ac.uk</a></span>
   </div>
 </footer>
@@ -581,7 +581,7 @@ footer a{color:var(--ink)}footer a:hover{text-decoration:underline}
   function startMap(){
     if (mapStarted) return; mapStarted = true;
     var svg = d3.select('#map'), Wm = 960, Hm = 470;
-    var proj = d3.geoNaturalEarth1().rotate([-150,0]).scale(172).translate([Wm/2, Hm/2+22]), path = d3.geoPath(proj), defs = svg.append('defs');
+    var proj = d3.geoNaturalEarth1().rotate([-11,0]).scale(172).translate([Wm/2, Hm/2+22]), path = d3.geoPath(proj), defs = svg.append('defs');
     var hg = defs.append('linearGradient').attr('id','hotGrad').attr('x1',0).attr('x2',1).attr('y1',0).attr('y2',1);
     hg.append('stop').attr('offset',0).attr('stop-color','#2997ff').attr('stop-opacity',.75); hg.append('stop').attr('offset',1).attr('stop-color','#a259ff').attr('stop-opacity',.75);
     var ag = defs.append('linearGradient').attr('id','arcGrad').attr('gradientUnits','userSpaceOnUse').attr('x1',0).attr('x2',Wm);
@@ -592,18 +592,18 @@ footer a{color:var(--ink)}footer a:hover{text-decoration:underline}
       var feats = topojson.feature(world, world.objects.countries).features;
       svg.append('g').selectAll('path').data(feats).enter().append('path').attr('class','land').attr('d',path);
       svg.append('g').selectAll('path').data(feats.filter(function(f){return hot[f.id];})).enter().append('path').attr('class','land hot').attr('d',path);
-      var home = {c:[144.96,-37.81]};
+      var home = {c:[-3.19,55.95]};
       var nodes = [
         {name:'Mainland China', c:[123.43,41.80], dx:8, dy:-8}, {name:'Hong Kong', c:[114.17,22.32], dx:-78, dy:16},
         {name:'Australia', c:[138.60,-34.93], dx:-70, dy:-4}, {name:'New Zealand', c:[174.76,-36.85], dx:10, dy:4},
-        {name:'United States', c:[-98.5,39.5], dx:-40, dy:-12}, {name:'United Kingdom', c:[-1.5,52.6], dx:-30, dy:-12}, {name:'Poland', c:[19.4,52.1], dx:8, dy:16}
+        {name:'United States', c:[-98.5,39.5], dx:-40, dy:-12}, {name:'United Kingdom', c:[-1.5,52.6], dx:-102, dy:12}, {name:'Poland', c:[19.4,52.1], dx:8, dy:16}
       ];
       var gA = svg.append('g'), gD = svg.append('g');
       setTimeout(function(){ document.getElementById('map').classList.add('on'); }, 200);
       var hp = proj(home.c);
       gD.append('circle').attr('class','pulse home-pulse').attr('cx',hp[0]).attr('cy',hp[1]).attr('r',5);
       gD.append('circle').attr('class','home').attr('cx',hp[0]).attr('cy',hp[1]).attr('r',5);
-      gD.append('text').attr('x',hp[0]+10).attr('y',hp[1]+16).text('Melbourne');
+      gD.append('text').attr('x',hp[0]-68).attr('y',hp[1]-6).text('Edinburgh');
       nodes.forEach(function(n, i){
         var p = proj(n.c), mid = [(hp[0]+p[0])/2, (hp[1]+p[1])/2], dist = Math.hypot(p[0]-hp[0], p[1]-hp[1]), ctrl = [mid[0], mid[1] - Math.min(dist*.35, 120)];
         var arc = gA.append('path').attr('class','arc').attr('d','M'+hp[0]+','+hp[1]+' Q'+ctrl[0]+','+ctrl[1]+' '+p[0]+','+p[1]), L = arc.node().getTotalLength();
